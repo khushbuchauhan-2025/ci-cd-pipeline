@@ -1,0 +1,19 @@
+
+name: Test World CI/CD
+
+# Trigger workflow on every push
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello-world:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello World test 1
+        run: echo "Hello World test 1!"
+
+      - name: Print success message
+        run: echo "GitHub Actions CI/CD is working!"
