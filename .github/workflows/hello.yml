@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Print Hello World
-        run: ehco "Hello World!"
+        run: echo "Hello World!"
 
       - name: Print success message
         run: echo "GitHub Actions CI/CD is working!"
